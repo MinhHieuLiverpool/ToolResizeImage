@@ -1,0 +1,10 @@
+# Core Desktop UI & Image Processing
+PySide6>=6.6.0
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python-headless>=4.8.0
+
+# AI Pose Backends (cài cả 2 hoặc chọn 1 trong 2)
+# Lưu ý: MediaPipe ổn định nhất trên Python 3.10 - 3.12; YOLOv8-Pose hỗ trợ cả Python 3.10 - 3.13
+mediapipe>=0.10.14
+ultralytics>=8.1.0
